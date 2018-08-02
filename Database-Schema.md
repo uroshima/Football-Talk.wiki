@@ -1,4 +1,4 @@
-Users 
+**Users **
 
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
@@ -13,4 +13,5 @@ Users
 
 
 index on username, unique: true
+
 index on session_token, unique: true
