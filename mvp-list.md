@@ -1,6 +1,6 @@
 
 # MVP List
-Welcome to Football Talk, a Medium clone for football(soccer). Football Talk is a publishing platform where people can read important, insightful stories on the different topics related to football.
+Welcome to Football Talk, a Medium clone for football(soccer). Football Talk is a publishing platform where people can read football news and insightful stories on the different topics related to football.
 
 ## 1. Hosting on Heroku (08/07/2018)
 ## 2. New account creation, login, and guest/demo login (08/08/2018, 2 days)
