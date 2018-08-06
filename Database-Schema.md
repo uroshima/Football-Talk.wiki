@@ -16,13 +16,14 @@
 
 * index on session_token, unique: true
 
-# **Likes**
+# **Claps**
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign_key |
 | story_id    | integer   | not null, indexed, foreign_key |
+| num_of_claps| integer   |                                | 
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
