@@ -1,4 +1,4 @@
-**Users **
+# **Users** 
 
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
@@ -12,11 +12,11 @@
 | updated_at      	| datetime  	| not null                  	|
 
 
-index on username, unique: true
+* index on username, unique: true
 
-index on session_token, unique: true
+* index on session_token, unique: true
 
-**Likes**
+# **Likes**
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -27,36 +27,33 @@ index on session_token, unique: true
 | updated_at  | datetime  | not null                       |
 
 
-user_id references users
+* user_id references users
 
-story_id references stories
+* story_id references stories
 
-index on [:story_id, :user_id], unique: true
+* index on [:story_id, :user_id], unique: true
 
-index on :user_id, unique: true
+* index on :user_id, unique: true
 
 
-**Stories**
+# **Stories**
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
-| category_id | integer   | not null, indexed, foreign_key |
+| content     | text      | not null                       |
 | author_id   | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 
-author_id references users
+* author_id references users
 
-category_id references categories
+* index on author_id
 
-index on author_id
 
-index on category_id
-
-**Comments**
+# **Comments**
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -67,27 +64,16 @@ index on category_id
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-user_id references users
+* user_id references users
 
-story_id references stories
+* story_id references stories
 
-index on [:story_id, :user_id], unique: true
+* index on [:story_id, :user_id], unique: true
 
-index on :user_id, unique: true
+* index on :user_id, unique: true
 
-**Categories**
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary_key |
-| name        | string    | not null, indexed     |
-| description | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-index on name
-
-**Follows**
+# **Follows**
 
 | column name | data type | details           |
 |-------------|-----------|-------------------|
@@ -96,4 +82,4 @@ index on name
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
 
-index on [:follower_id, :followee_id], unique: true
+* index on [:follower_id, :followee_id], unique: true
