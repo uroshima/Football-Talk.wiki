@@ -3,27 +3,27 @@
 Our components are organized as follows:
 
 * Root
-** App
+* * App
 * * * NavBar
 * * * Stories Feed
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-Splash
+* * Splash
 * /login
-SessionForm
+* * SessionForm
 * /signup
-SessionForm
-* /feed
-ChirpIndex
-ChirpIndexItem
+* * SessionForm
+* /news feed
+* * StoryIndex
+* * * StoryIndexItem
 * /users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-* /chirps/new
-ChirpForm
-* /chirps/:chirpId
-ChirpShow
-* /chirps/:chirpId/edit
-ChirpForm
+* * ProfileComponent
+* * StoryIndex
+* * * StoryIndexItem
+* /stories/new
+* * StoryForm
+* /stories/:storyId
+* * StoryShow
+* /stories/:storyId/edit
+* * StoryForm
