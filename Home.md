@@ -1,6 +1,6 @@
 Welcome to the Football Talk wiki!
 
-# Football Talk Proposal
+# Football Talk Design Documents
 
 [Football Talk Heroku]()(this link doesn't work yet)
 
