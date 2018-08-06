@@ -11,7 +11,7 @@ Welcome to Football Talk, a Medium clone for football(soccer). Football Talk is 
 * ### Users can view a feed of stories
 * ### Logged in users can comment and clap on different stories
 ## 4. Comments & Claps (08/12/2018, 2 days)
-* ### Logged in users can 'clap' and comment on different stories
+* ### Logged in users can 'clap' and 'comment' on different stories
 * ### The clap count is displayed for each story
 ## 5. Dashboard and Profile (08/14/2018, 1 day)
 * ### Users have a dashboard of other user's stories
