@@ -9,4 +9,4 @@ Welcome to the Football Talk wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
+
