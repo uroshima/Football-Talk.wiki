@@ -1,8 +1,8 @@
-Welcome to the medium wiki!
+Welcome to the Football Talk wiki!
 
-# Medium Proposal
+# Football Talk Proposal
 
-[Medium Heroku]()(this link doesn't work yet)
+[Football Talk Heroku]()(this link doesn't work yet)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
