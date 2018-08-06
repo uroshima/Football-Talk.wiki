@@ -3,7 +3,7 @@
 Our components are organized as follows:
 
 * Root
-* * App
+ * App
 * * * NavBar
 * * * Stories Feed
 The following routes, defined in App, will render components between NavBar and Footer.
