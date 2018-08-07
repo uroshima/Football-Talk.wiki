@@ -14,3 +14,6 @@
 * POST /api/stories - creates a story
 * PATCH /api/stories/:id - edit a story
 * DELETE /api/stories/:id - remove a story
+### claps 
+* GET /api/stories/:story_id/claps - clap to the story
+* DELETE /api/stories/:story_id/claps - unclap to the story
