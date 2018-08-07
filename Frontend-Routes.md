@@ -13,11 +13,12 @@ Our components are organized as follows:
   * SessionForm
 * `/signup`
   * SessionForm
-* `/news feed`
+* `/newsfeed`
   * StoryIndex
     * StoryIndexItem
 * `/users/:userId`
   * ProfileComponent
+  * ClapContainer
   * StoryIndex
     * StoryIndexItem
 * `/stories/new`
