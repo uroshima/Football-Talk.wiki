@@ -22,6 +22,7 @@
 |`id`          | integer   | not null, primary key          |
 |`user_id`     | integer   | not null, indexed, foreign_key |
 |`story_id`    | integer   | not null, indexed, foreign_key |
+|`num_of_claps`| integer   | not null                       |
 |`created_at`  | datetime  | not null                       |
 |`updated_at`  | datetime  | not null                       |
 
@@ -71,15 +72,3 @@
 
 * index on :user_id, unique: true
 
-
-# **`Follows`**
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-|`id`         | integer   | not null, primary_key | 
-|`follower_id`| integer   | not null, indexed     |
-|`followee_id`| integer   | not null, indexed     |
-|`created_at` | datetime  | not null              |
-|`updated_at` | datetime  | not null              |
-
-* index on [:follower_id, :followee_id], unique: true
