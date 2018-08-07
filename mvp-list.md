@@ -7,7 +7,7 @@ Welcome to Football Talk, a Medium clone for football(soccer). Football Talk is 
 * ### Users can sign up, sign in, log out
 * ### Users can't use certain features without logging in (creating stories, clap & comment on stories)
 ## 3. Stories (08/10/2018, 2 days)
-* ### Logged in users can create stories
+* ### Logged in users can CRUD(create, read, update, delete) stories
 * ### Users can view a feed of stories
 * ### Logged in users can comment and clap on different stories
 ## 4. Comments & Claps (08/12/2018, 2 days)
