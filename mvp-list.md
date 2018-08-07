@@ -3,7 +3,7 @@
 Welcome to Football Talk, a Medium clone for football(soccer). Football Talk is a publishing platform where people can read football news and insightful stories on the different topics related to football.
 
 ## 1. Hosting on Heroku (08/07/2018)
-## 2. New account creation, login, and guest/demo login (08/08/2018, 2 days)
+## 2. New account creation, login (08/08/2018, 2 days)
 * ### Users can sign up, sign in, log out
 * ### Users can't use certain features without logging in (creating stories, clap & comment on stories)
 ## 3. Stories (08/10/2018, 2 days)
