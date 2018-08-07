@@ -2,27 +2,27 @@
 
 Our components are organized as follows:
 
-* Root
-  * App
-     * NavBar 
-     * Stories Feed - The following routes, defined in App, will render components between NavBar and Footer.
+* `Root`
+  * `App`
+     * `NavBar` 
+     * `Stories Feed` - The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+*`/`
   * Splash
-* /login
+* `/login`
   * SessionForm
-* /signup
+* `/signup`
   * SessionForm
-* /news feed
+* `/news feed`
   * StoryIndex
     * StoryIndexItem
-* /users/:userId
+* `/users/:userId`
   * ProfileComponent
   * StoryIndex
     * StoryIndexItem
-* /stories/new
+* `/stories/new`
   * StoryForm
-* /stories/:storyId
+* `/stories/:storyId`
   * StoryShow
-* /stories/:storyId/edit
+* `/stories/:storyId/edit`
   * StoryForm
